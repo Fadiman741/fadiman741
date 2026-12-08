@@ -50,19 +50,19 @@
   <hr />
     <tr>
       <td align="center" width="50%">
-        <img
-          src="https://github-readme-stats.vercel.app/api?username=fadiman741&show_icons=true&hide_border=true&bg_color=00000000&title_color=14b8a6&text_color=94a3b8&icon_color=d4a853"
-          alt="GitHub statistics"
-        />
+      <img
+        src="https://github-stats-extended.vercel.app/api?username=fadiman741&show_icons=true&hide_border=true&bg_color=00000000&title_color=14b8a6&text_color=94a3b8&icon_color=d4a853"
+        alt="Mafadi's GitHub statistics"
+      />
       </td>
       <td align="center" valign="middle">
         <strong>│</strong>
       </td>
       <td align="center" width="44%">
-        <img
-          src="https://github-readme-stats.vercel.app/api/top-langs/?username=fadiman741&layout=compact&hide_border=true&bg_color=00000000&title_color=14b8a6&text_color=94a3b8"
-          alt="Most used languages"
-        />
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=fadiman741&layout=compact&hide_border=true&bg_color=00000000&title_color=14b8a6&text_color=94a3b8"
+        alt="Most used programming languages"
+      />
       </td>
     </tr>
   </table>
@@ -84,15 +84,15 @@
     width="57%"
   />
 </div>
-
- 
   <hr />
 
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=fadiman741&bg_color=00000000&color=94a3b8&line=14b8a6&point=d4a853&area=true&area_color=14b8a6&hide_border=true"
-    alt="GitHub activity graph"
-    width="100%"
-  />
+<img
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=fadiman741&bg_color=00000000&color=94a3b8&line=14b8a6&point=d4a853&area=true&area_color=14b8a6&hide_border=true"
+  alt="Mafadi's GitHub activity graph"
+  width="100%"
+/>
+
+
   <hr />
   
 
